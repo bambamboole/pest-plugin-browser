@@ -1,6 +1,6 @@
 {
-    "name": "pestphp/pest-plugin-browser",
-    "description": "Pest plugin to test browser interactions",
+    "name": "bambamboole/extended-pest-plugin-browser",
+    "description": "Fork from Pest plugin to test browser interactions",
     "keywords": [
         "php",
         "framework",
